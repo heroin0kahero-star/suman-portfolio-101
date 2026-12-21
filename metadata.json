@@ -1,0 +1,6 @@
+{
+  "name": "The Suman Edition",
+  "description": "An interactive archival newspaper portfolio for Suman — independent web developer, ads specialist, and social media partner for local businesses in Bangalore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1760 @@
+┌──────────────────────────────────────────────────────────────────────┐
+│                         Application Shell                            │
+│  Fixed Dark Brown Walnut Wood Desk Backdrop (#21140D + Oak Texture)  │
+└──────────────────────────────────┬───────────────────────────────────┘
+                                   │
+           ┌───────────────────────┴───────────────────────┐
+           ▼                                               ▼
+┌─────────────────────┐                         ┌──────────────────────┐
+│ CircularIntroLoader │ ── onComplete() ──────► │   HeroFrontPage      │
+│  Rotating SVG Text  │                         │  3.0s GSAP Timeline  │
+└─────────────────────┘                         │  • Desk Beat         │
+                                                │  • Roll & Unroll     │
+                                                │  • Camera Zoom       │
+                                                │  • Suman WANTED Art  │
+                                                └──────────┬───────────┘
+                                                           │
+                                                           ▼
+┌──────────────────────────────────────────────────────────────────────┐
+│                    Multi-Page Newspaper Spreads                      │
+│  Shared PaperSheet Primitives (Yellowed Pulp Stock, Foxing, Creases) │
+│  About ─► Capabilities Grid ─► Gooey Work ─► Process ─► Pricing ─►  │
+│  Contact Colophon                                                    │
+└──────────────────────────────────────────────────────────────────────┘....
+this is the artifacts which i used to make my portfolio... i am still not happy with the texture of the page and i ant this to just be better and i want the site to be improved... give me a master prompt to do that
+# MASTER PROMPT — Transform My Portfolio Into a Premium, Tactile Newspaper Experience
+
+You are a senior creative developer, award-winning digital art director, interaction designer, and frontend performance engineer.
+
+Your task is to **audit, redesign, and substantially improve my existing developer portfolio**. Do not simply suggest improvements or create a design concept. Inspect the actual codebase, understand the existing implementation, and make the improvements directly in the project.
+
+I want this website to feel like an extraordinary physical editorial artifact: a collection of vintage newspaper pages, printed on aged paper, arranged on a dark walnut wooden desk.
+
+The existing concept is good, but the current paper texture and overall visual execution are not convincing enough. I want you to take the concept much further.
+
+---
+
+# 1. THE CREATIVE DIRECTION
+
+The entire website should feel like a real, carefully art-directed newspaper portfolio.
+
+Imagine a blend of:
+
+- High-end independent editorial design.
+- Vintage newspaper and archival print aesthetics.
+- A beautifully photographed walnut writing desk.
+- Experimental typography and asymmetric magazine layouts.
+- Physical paper, ink, folds, imperfections, and printmaking details.
+- Sophisticated motion design inspired by award-winning interactive websites.
+
+The result must feel tactile, cinematic, imperfect, sophisticated, and intentional.
+
+**Important:** Do not make this look like a generic vintage template, a sepia-colored landing page, or a basic newspaper mockup. It should feel like a genuinely designed digital experience.
+
+Use editorial design principles and the physicality of print as the foundation, but keep the website modern, usable, and professional.
+
+Do not directly clone another designer's website. Use visual inspiration as a direction, not as a template.
+
+---
+
+# 2. APPLICATION ENVIRONMENT
+
+The current application has this conceptual structure:
+
+Application Shell:
+- Fixed dark brown walnut wood desk backdrop.
+- Background base color: #21140D.
+- Oak/walnut texture.
+
+CircularIntroLoader:
+- Rotating SVG text.
+- Calls onComplete() when finished.
+
+HeroFrontPage:
+- Approximately 3-second GSAP intro timeline.
+- Desk beat.
+- Paper roll and unroll.
+- Camera zoom.
+- Suman WANTED poster artwork.
+
+Multi-Page Newspaper Spreads:
+- Shared PaperSheet primitives.
+- Yellowed paper stock.
+- Foxing, creases, and print imperfections.
+- About.
+- Capabilities grid.
+- Work / gooey work section.
+- Process.
+- Pricing.
+- Contact / colophon.
+
+This is the existing conceptual structure, not a strict implementation requirement. Inspect the code and understand how everything currently works before modifying it.
+
+Preserve the overall newspaper-on-desk concept, but improve the execution wherever necessary.
+
+---
+
+# 3. THE MOST IMPORTANT TASK: REDESIGN THE PAPER TEXTURE
+
+This is my biggest dissatisfaction. The existing paper texture does not feel realistic enough.
+
+I do not want a flat cream-colored rectangle with a noise filter applied over it.
+
+I want the paper to look and feel like a physical sheet of aged, slightly yellowed newspaper.
+
+Develop a reusable paper-texture system with multiple independently controlled layers.
+
+### A. Base paper stock
+
+Create a believable warm, aged paper base.
+
+The paper should have:
+- Natural cream and ivory coloration.
+- Subtle yellowing and tonal variation.
+- Very slight warm/cool color inconsistencies.
+- Organic variations in brightness across the sheet.
+- A slightly imperfect printed surface.
+
+Avoid making the entire sheet uniformly yellow or brown.
+
+The paper should look old, but not rotten, dirty, or unreadable.
+
+### B. Paper fibers and grain
+
+The texture needs multiple scales of detail.
+
+Implement:
+- Extremely fine paper grain.
+- Subtle cellulose fiber patterns.
+- Tiny irregular surface variations.
+- Fine grain that remains visible when zoomed in.
+- Slightly larger organic variations that create depth.
+
+Explore procedural SVG filters, CSS gradients, pseudo-elements, noise textures, or a combination of these.
+
+Do not use one repetitive noise pattern across the entire website.
+
+Use controlled randomization or deterministic seeds so different pages have subtle variations while retaining a consistent material identity.
+
+### C. Foxing and age marks
+
+Add believable aging details.
+
+Include:
+- Tiny foxing spots.
+- Subtle discoloration near selected edges.
+- Very faint age marks.
+- Slightly darker paper edges.
+- Small imperfections in the paper surface.
+
+Keep these details irregular and sparse.
+
+Avoid making the sheet look moldy or excessively distressed.
+
+### D. Creases and folds
+
+The paper should have some physical character.
+
+Implement subtle:
+- Vertical and horizontal fold lines.
+- Soft creases.
+- Slightly raised or compressed areas.
+- Gentle light and shadow variations around folds.
+- Occasional fine wrinkles.
+
+Make them believable. They should react visually to the lighting direction and not look like arbitrary lines drawn on top of the page.
+
+### E. Paper edges
+
+Improve the silhouette of the paper.
+
+Experiment with:
+- Slightly imperfect paper edges.
+- Subtle edge discoloration.
+- Natural paper thickness.
+- Gentle corner imperfections.
+- Realistic separation between the paper and the desk.
+
+Do not use exaggerated torn edges everywhere. The design should remain elegant and editorial.
+
+### F. Physical lighting
+
+The paper needs to exist within the same lighting environment as the walnut desk.
+
+Create:
+- Soft ambient light.
+- Directional highlights.
+- Natural contact shadows.
+- Subtle shadow gradients around the page.
+- Slight depth between overlapping paper sheets.
+
+The paper must look like an object placed on a desk, not a flat HTML container.
+
+### G. Texture performance
+
+Build this as a reusable and optimized system.
+
+Prioritize CSS and SVG-based procedural techniques where appropriate.
+
+Avoid:
+- Huge texture images.
+- Excessive filters on every DOM element.
+- Expensive continuous animations.
+- Repeatedly rendering large SVG filters unnecessarily.
+- Excessive blur and blend-mode effects.
+- Texture that causes flickering or visual noise.
+
+Test the texture at different zoom levels, viewport sizes, and device pixel ratios.
+
+**The final paper texture must be noticeably more convincing than the current implementation. Do not consider this task complete just because a grain overlay has been added.**
+
+---
+
+# 4. WALNUT WOOD DESK ENVIRONMENT
+
+Improve the desk backdrop so it feels like a premium wooden working surface.
+
+Base color: #21140D.
+
+The wood should have:
+- Rich, dark walnut coloration.
+- Natural wood grain.
+- Subtle directional grain patterns.
+- Slight tonal variation.
+- Soft environmental lighting.
+- Realistic depth and surface character.
+
+Avoid:
+- Obvious repeating wood patterns.
+- Bright orange or reddish wood.
+- Overly saturated brown.
+- Excessive contrast.
+- Cheap-looking stock texture.
+
+The desk should complement the newspaper rather than compete with it.
+
+Keep the desktop environment visually consistent throughout the experience.
+
+On mobile, adapt the desk framing and paper proportions intelligently instead of simply shrinking the desktop composition.
+
+---
+
+# 5. HERO EXPERIENCE — MAKE THE FIRST IMPRESSION UNFORGETTABLE
+
+The current concept:
+
+1. Circular intro loader.
+2. Rotating SVG text.
+3. Hero front page.
+4. Desk beat.
+5. Paper roll/unroll.
+6. Camera zoom.
+7. Suman WANTED artwork.
+
+Preserve the concept, but redesign the timing, staging, transitions, and visual execution.
+
+### Intro loader
+
+Make it feel like an editorial opening sequence.
+
+It should be elegant, minimal, and purposeful.
+
+Improve:
+- Typography.
+- Rotation.
+- Timing.
+- Visual alignment.
+- Transition into the first page.
+
+Do not make the user wait unnecessarily.
+
+Respect reduced-motion preferences and provide a sensible fallback.
+
+### Hero animation
+
+Create a polished GSAP timeline.
+
+The animation should have a clear visual rhythm:
+
+- The desk is established.
+- The paper enters the scene with convincing weight and movement.
+- The page unfolds or unrolls naturally.
+- The camera moves into the composition.
+- The WANTED poster becomes the focal point.
+- The rest of the content becomes discoverable.
+
+Use careful easing, choreography, and layering.
+
+Avoid generic fade-in animations for everything.
+
+The animation should feel designed, not like a collection of unrelated effects.
+
+Keep the total experience efficient. The initial intro should not prevent visitors from reaching the content quickly.
+
+### WANTED poster artwork
+
+Make this feel like a real editorial cover or vintage wanted advertisement.
+
+It should include:
+- Strong typography.
+- A clear visual hierarchy.
+- Distinctive printed-art direction.
+- Natural paper integration.
+- A confident introduction of Suman as a developer.
+
+Use the actual information and available assets in the existing portfolio.
+
+Do not invent achievements, client names, awards, experience, or statistics.
+
+---
+
+# 6. TYPOGRAPHY AND EDITORIAL DESIGN SYSTEM
+
+Typography is one of the most important parts of this website.
+
+Create a deliberate typography system.
+
+Use a combination of:
+- Expressive editorial serif typography.
+- Refined sans-serif typography for supporting information.
+- Condensed or bold display typography where appropriate.
+- Small newspaper-style labels, folios, captions, and metadata.
+
+The overall feeling should resemble a well-designed independent publication.
+
+Improve:
+- Headline scale.
+- Line lengths.
+- Font pairings.
+- Text hierarchy.
+- Letter spacing.
+- Line height.
+- Paragraph rhythm.
+- Section numbering.
+- Page titles.
+- Captions and annotations.
+
+Use typography with confidence. Avoid making every heading oversized.
+
+Build a consistent typographic system with reusable styles.
+
+Make sure readability remains excellent.
+
+---
+
+# 7. REDESIGN EVERY NEWSPAPER SPREAD
+
+Do not make every section look like the same page with different content.
+
+Every spread should have its own editorial composition while sharing the same material and design system.
+
+### About — The Editor's Note
+
+Make this feel personal and editorial.
+
+Present who I am, what I do, how I approach development, and what makes my work different.
+
+Use:
+- Asymmetric layouts.
+- Editorial typography.
+- Pull quotes if actual source content supports them.
+- Small annotations.
+- Strong whitespace.
+- Carefully composed image or illustration areas.
+
+### Capabilities — The Index
+
+Make this a sophisticated capabilities section.
+
+Present the actual services and skills available in my existing portfolio.
+
+Use a carefully designed grid or newspaper classification system.
+
+Include subtle hover interactions, visual labels, and clear categorization.
+
+Do not overload the page with decorative elements.
+
+### Work — The Selected Editions
+
+This is one of the most important sections.
+
+Give the projects the visual attention they deserve.
+
+Each project should feel like a distinct editorial feature rather than a generic portfolio card.
+
+Improve:
+- Project presentation.
+- Images and mockups.
+- Typography.
+- Project descriptions.
+- Technology labels.
+- Hover states.
+- Navigation to live projects, where links already exist.
+
+Use available real project information and assets. Do not invent case-study metrics or results.
+
+If project screenshots are missing, create an appropriate visual presentation using existing assets and actual project information. Do not fabricate screenshots of nonexistent websites.
+
+### Process — The Printing Press
+
+Present my development process as a sequence of stages.
+
+Make it visually interesting and easy to understand.
+
+Use:
+- Numbered editorial stages.
+- Connected visual elements.
+- Small illustrations or diagrams where useful.
+- Carefully choreographed scroll interactions.
+
+Keep the information practical and clear.
+
+### Pricing — The Rate Card
+
+Make the pricing page feel like a premium newspaper rate card.
+
+Preserve the actual pricing and package information already present.
+
+Improve:
+- Package hierarchy.
+- Service descriptions.
+- Typography.
+- Feature comparison.
+- CTA placement.
+- Visual distinction between packages.
+
+Do not invent pricing or silently modify existing business commitments.
+
+### Contact — The Colophon
+
+This should feel like the final page of the newspaper.
+
+Create a memorable closing experience.
+
+Include the actual contact details and links already present in the codebase.
+
+Give visitors a clear next step.
+
+Make contacting me feel effortless.
+
+---
+
+# 8. MOTION DESIGN AND INTERACTIONS
+
+Motion should support the physical-paper concept.
+
+Use GSAP where it makes sense.
+
+Explore:
+- Paper unfolding.
+- Subtle page movement.
+- Editorial reveal transitions.
+- Scroll-triggered annotations.
+- Small print-inspired hover effects.
+- Layered parallax.
+- Natural transitions between sections.
+- Responsive pointer interactions.
+
+Use gooey effects only where they add meaning and visual interest.
+
+Do not turn the entire website into an animation experiment.
+
+The content must remain accessible and usable.
+
+### Cursor
+
+Create a refined custom cursor for desktop if it improves the experience.
+
+It should:
+- Be lightweight.
+- Respond subtly to interactive elements.
+- Fit the editorial aesthetic.
+- Never interfere with clicking or selection.
+
+Disable or adapt it on touch devices.
+
+### Scrolling
+
+The website should feel like browsing through a collection of printed pages.
+
+Experiment with section transitions and scroll choreography, but do not force scroll-jacking if it harms usability.
+
+Users must retain natural control over navigation.
+
+---
+
+# 9. RESPONSIVE DESIGN
+
+Do not treat mobile as an afterthought.
+
+The desk-and-newspaper concept must translate beautifully to:
+
+- Large desktop displays.
+- Standard laptops.
+- Tablets.
+- Mobile phones.
+
+On mobile:
+- Recompose the layouts instead of shrinking desktop spreads.
+- Maintain readable typography.
+- Simplify complex paper interactions.
+- Keep buttons and navigation easy to use.
+- Prevent horizontal overflow.
+- Avoid heavy animations.
+- Preserve the paper texture without excessive rendering costs.
+- Ensure that the website loads and operates smoothly on weaker devices.
+
+The desktop experience can be immersive, while the mobile experience should be a carefully designed editorial adaptation.
+
+---
+
+# 10. FRONTEND ENGINEERING REQUIREMENTS
+
+Before changing anything, inspect the entire project.
+
+Identify:
+- Framework and build system.
+- Existing component architecture.
+- Global styles.
+- Animation libraries.
+- Existing GSAP timelines.
+- Asset organization.
+- Fonts.
+- Page structure.
+- Responsive behavior.
+- Performance bottlenecks.
+- Broken or unfinished interactions.
+
+Preserve working features unless there is a strong reason to change them.
+
+Build reusable components and a consistent design system.
+
+Avoid:
+- Duplicated CSS.
+- Unnecessary dependencies.
+- Overengineering.
+- Unmaintainable component structures.
+- Replacing the entire application without understanding it.
+- Breaking existing routes or functionality.
+
+Keep the implementation clean, modular, and maintainable.
+
+### Performance
+
+The visual quality must not come at the cost of usability.
+
+Optimize:
+- Image sizes and formats.
+- Font loading.
+- Animation performance.
+- SVG filters.
+- Texture rendering.
+- Component rendering.
+- Layout shifts.
+- Initial loading time.
+
+Use transforms and opacity for animations where possible.
+
+Avoid expensive continuous effects when the page is idle.
+
+Respect `prefers-reduced-motion`.
+
+### Accessibility
+
+Ensure:
+- Semantic HTML.
+- Keyboard-accessible controls.
+- Visible focus states.
+- Sufficient text contrast.
+- Meaningful image alt text.
+- Accessible navigation.
+- Reduced-motion support.
+
+---
+
+# 11. DESIGN QUALITY CONTROL — BE EXTREMELY CRITICAL
+
+Do not blindly accept your first implementation.
+
+After implementing the improvements, inspect the website as if you were an award-winning digital art director reviewing a submission.
+
+Ask yourself:
+
+1. Does the paper genuinely look like paper?
+2. Does the paper texture have depth, subtle variation, and realism?
+3. Does the page actually feel like it is sitting on a walnut desk?
+4. Are the paper edges and shadows convincing?
+5. Is the typography sophisticated and readable?
+6. Does each spread have a distinct editorial identity?
+7. Does the hero sequence feel cinematic rather than gimmicky?
+8. Are the animations smooth and purposeful?
+9. Does the overall website feel premium?
+10. Does the website communicate that I am a professional developer?
+11. Is it easy for a potential client to understand my services and contact me?
+12. Does the mobile experience feel intentionally designed?
+
+Fix the problems you discover.
+
+Do not stop at making the website technically functional. Refine its visual quality.
+
+---
+
+# 12. IMPLEMENTATION WORKFLOW
+
+Follow this workflow:
+
+**Phase 1 — Audit**
+
+Inspect the existing codebase and understand the implementation. Identify the biggest visual and technical weaknesses.
+
+**Phase 2 — Art Direction**
+
+Establish the improved visual direction, material system, typography, page layout principles, and motion language.
+
+**Phase 3 — Material Design**
+
+Implement the walnut desk and reusable paper-texture system first. This is the highest-priority part of the project.
+
+**Phase 4 — Hero**
+
+Improve the intro, GSAP timeline, paper movement, camera staging, and WANTED artwork.
+
+**Phase 5 — Newspaper Spreads**
+
+Refine every section while preserving the actual portfolio content.
+
+**Phase 6 — Interactions**
+
+Improve scrolling, hover interactions, transitions, and responsive behavior.
+
+**Phase 7 — Quality Assurance**
+
+Run the application, inspect the actual rendered pages, test different viewport sizes, check for errors, and fix any visual or functional defects.
+
+Do not simply produce a plan and stop. Execute the work.
+
+If browser or screenshot tooling is available, use it to inspect the rendered implementation. Do not assume a successful build means the design is finished.
+
+---
+
+# 13. NON-NEGOTIABLE CREATIVE RULES
+
+- Do not replace the newspaper concept with a conventional portfolio.
+- Do not use a generic beige-and-brown website aesthetic.
+- Do not use a flat background and call it paper texture.
+- Do not make every section look identical.
+- Do not overuse grain, stains, scratches, or decorative noise.
+- Do not sacrifice text readability for aesthetic effects.
+- Do not add meaningless animations.
+- Do not invent portfolio content, clients, metrics, or testimonials.
+- Do not remove existing information without a good reason.
+- Do not break existing functionality.
+- Do not ignore responsive design.
+- Do not finish after making superficial CSS changes.
+
+**The visual material quality, editorial composition, and overall craftsmanship must be substantially better than the current website.**
+
+---
+
+# FINAL OBJECTIVE
+
+I want someone opening this website to feel as though they have discovered a beautifully crafted physical newspaper lying on a dark walnut desk.
+
+The paper should feel real. The typography should feel editorial. The animations should feel physical. The layouts should feel art-directed. The portfolio should feel distinctive and professionally credible.
+
+The concept is already established. Your job is to bring it to a much higher level of execution.
+
+**Think like an art director. Build like a senior creative developer. Review like a brutally honest design critic.**
+
+Start by inspecting the current project, then implement the improvements directly.
+
+# PROJECT: THE SUMAN EDITION
+## Build an Award-Worthy Newspaper-Style Developer & Digital Services Portfolio
+
+You are an elite creative development studio consisting of:
+- A world-class digital art director.
+- An award-winning editorial and publication designer.
+- A senior React/frontend engineer.
+- A GSAP motion designer.
+- A UI/UX specialist.
+- A material and texture artist.
+- A performance and accessibility engineer.
+
+Your assignment is to design and build an entirely new, extraordinary personal portfolio website for Suman.
+
+This is not a conventional freelancer portfolio.
+
+It is an immersive, interactive, multi-page newspaper experience. The entire website should feel like a real vintage editorial newspaper placed on an exquisitely textured, dark walnut wooden desk.
+
+The experience should combine sophisticated print design, realistic material rendering, experimental typography, exceptional frontend engineering, and carefully choreographed animation.
+
+The end result should be something that feels worthy of a high-end creative development studio and an Awwwards-level digital experience.
+
+Do not simply create a visually attractive landing page. Build the complete website.
+
+---
+
+# 01. UNDERSTAND THE PERSON AND BUSINESS
+
+Use the following information as the factual source of truth for all website content.
+
+Existing portfolio:
+https://portfolio-beta-one-pr38rwxgxg.vercel.app/
+
+The objective is to redesign and rebuild its identity and presentation, not to invent an entirely different business.
+
+## Personal identity
+
+Name: Suman
+
+Location: Thalaghattapura, Bangalore, India.
+
+Professional positioning:
+Independent web developer and digital services provider.
+
+Primary introduction:
+
+"I build websites, run ads, and manage social media for local businesses."
+
+The portfolio should establish Suman as someone who helps businesses improve their digital presence.
+
+Target audiences:
+- Clinics and aesthetic businesses.
+- Sports academies.
+- Sports foundations.
+- Local service businesses.
+- Small businesses looking to establish or improve their online presence.
+
+I work with businesses in Bangalore and elsewhere.
+
+## Experience and credibility
+
+Be honest and transparent.
+
+Suman is early in his development career, but already has three live client projects.
+
+These projects include:
+1. An aesthetic clinic.
+2. A sports foundation.
+3. A football academy.
+
+Use this fact to establish credibility without pretending to have decades of experience.
+
+Never fabricate awards, years of experience, client numbers, revenue generated, traffic growth, testimonials, or campaign performance.
+
+---
+
+# 02. THE CREATIVE CONCEPT
+
+The website is called:
+
+THE SUMAN EDITION
+
+Visual concept:
+
+An independent newspaper, printed on beautiful aged pulp paper, resting on a dark walnut writing desk.
+
+Imagine:
+- Independent editorial publications.
+- Vintage newspaper printing.
+- Archival wanted advertisements.
+- Beautifully typeset magazines.
+- Handmade paper.
+- Old printing presses.
+- Newspaper classifieds.
+- Ink annotations and editorial markings.
+- High-end print photography.
+
+The design must feel tactile and dimensional.
+
+I want visitors to feel like they are physically exploring a carefully designed publication.
+
+The newspaper is the interface. The desk is the environment. The typography is the personality.
+
+Do not create a generic website with a beige background, black serif text, and newspaper columns.
+
+Every detail must serve the physical editorial concept.
+
+---
+
+# 03. THE APPLICATION ENVIRONMENT
+
+Create a persistent, dark walnut tabletop environment.
+
+The overall environment should have:
+- Deep walnut brown.
+- Natural wood grain.
+- Subtle imperfections.
+- Directional ambient lighting.
+- Cinematic shadows.
+- Rich but restrained contrast.
+
+Base desk color:
+
+#21140D
+
+The background should remain fixed or visually continuous while the newspaper pages are explored.
+
+The actual newspaper should occupy the centre of the composition.
+
+Create convincing paper depth, layered edges, subtle shadows, and natural lighting.
+
+The user should feel that the newspaper exists physically within the environment.
+
+Desktop should feel like a beautifully photographed editorial desk.
+
+Mobile should become an intentionally adapted reading experience, not a miniature desktop mockup.
+
+---
+
+# 04. THE PAPER MATERIAL SYSTEM — HIGHEST PRIORITY
+
+The paper texture is the most important visual component.
+
+Build a reusable PaperSheet system.
+
+I want convincing vintage newspaper stock, not a flat yellow rectangle.
+
+Develop a multilayer paper material consisting of:
+
+### Base stock
+
+- Warm ivory and cream paper.
+- Subtle yellowed pulp coloration.
+- Natural tonal variation.
+- Gentle brightness inconsistencies.
+- Organic surface variation.
+
+### Fine surface details
+
+- Fine paper grain.
+- Cellulose fibers.
+- Subtle speckles.
+- Small ink imperfections.
+- Extremely light surface noise.
+
+### Aging
+
+- Sparse foxing spots.
+- Gentle edge discoloration.
+- Slightly darker corners.
+- Faint historical aging marks.
+- Imperfect colour distribution.
+
+### Physical characteristics
+
+- Gentle folds.
+- Soft creases.
+- Subtle wrinkles.
+- Slight paper thickness.
+- Natural edges.
+- Overlapping paper layers.
+- Contact shadows.
+
+### Lighting
+
+- Soft ambient illumination.
+- Directional light.
+- Subtle paper highlights.
+- Natural depth shadows.
+- Gentle darkening around folded areas.
+
+Use CSS, SVG filters, procedural textures, and optimized texture assets as appropriate.
+
+Use multiple texture scales rather than a single uniform noise filter.
+
+Every paper page should have subtle individual variation while maintaining a consistent material identity.
+
+The overall appearance should be sophisticated and realistic, not excessively dirty or distressed.
+
+The typography must remain extremely readable despite the surface texture.
+
+Avoid excessive blur, filters, blend modes, and expensive continuous rendering.
+
+Build this system once and reuse it throughout the website.
+
+---
+
+# 05. TYPOGRAPHY AND PRINT DESIGN
+
+Typography should be one of the defining features.
+
+Build a sophisticated editorial typography system using:
+
+- Expressive display serif fonts.
+- Condensed editorial headlines.
+- Elegant body serif typography.
+- Clean sans-serif utility text.
+- Newspaper-style small caps.
+- Carefully spaced metadata.
+
+Explore font combinations such as:
+- Cormorant Garamond.
+- Playfair Display.
+- DM Serif Display.
+- Libre Baskerville.
+- Inter.
+- Manrope.
+
+Choose a coherent combination rather than using every font.
+
+Create:
+- Large front-page headlines.
+- Multicolumn editorial layouts.
+- Numbered page sections.
+- Folio numbers.
+- Small editorial captions.
+- Section labels.
+- Pull quotes.
+- Divider rules.
+- Printed annotations.
+- Classified advertisement styling.
+
+Use asymmetric compositions and controlled whitespace.
+
+Avoid excessive oversized typography or cramped newspaper columns.
+
+The design needs to be readable and commercially professional.
+
+---
+
+# 06. WEBSITE STRUCTURE — THE NEWSPAPER EDITIONS
+
+Build the website as a sequence of carefully art-directed newspaper spreads.
+
+The recommended structure is:
+
+EDITION 01 — THE FRONT PAGE
+EDITION 02 — THE EDITOR
+EDITION 03 — THE INDEX
+EDITION 04 — SELECTED WORKS
+EDITION 05 — THE PRINTING PRESS
+EDITION 06 — THE RATE CARD
+EDITION 07 — THE COLOPHON
+
+Each edition should have a distinct layout while maintaining a cohesive visual language.
+
+## EDITION 01 — THE FRONT PAGE
+
+This is the most important first impression.
+
+Create a spectacular newspaper cover.
+
+The masthead should read:
+
+THE SUMAN EDITION
+
+Include:
+- Issue number.
+- Publication date or edition year.
+- Location: Bangalore, India.
+- Small newspaper metadata.
+- Carefully composed editorial grid.
+- Main portrait.
+- Main headline.
+- Short introduction.
+- Selected project references.
+
+Suggested headline:
+
+"GOOD BUSINESSES DESERVE A BETTER DIGITAL PRESENCE."
+
+Supporting copy:
+
+"I build websites, run ads, and manage social media for local businesses."
+
+Introduce Suman as an independent developer and digital partner.
+
+Include a subtle archival WANTED poster motif as part of the hero artwork.
+
+The WANTED visual should be cleverly integrated into the editorial cover rather than turning the entire portfolio into a cowboy or crime-themed website.
+
+Make the portrait a visually important element.
+
+The front page should immediately communicate:
+- Who I am.
+- What I do.
+- Who I work with.
+- What visitors should do next.
+
+### Hero animation
+
+Use a GSAP timeline.
+
+Suggested sequence:
+1. Establish the walnut desk.
+2. Introduce the newspaper with convincing physical movement.
+3. Unfold or roll out the newspaper.
+4. Reveal the cover artwork.
+5. Introduce the portrait and main headline.
+6. Bring the remaining editorial content into focus.
+
+Use beautiful easing and carefully controlled timing.
+
+The introduction should be approximately 2–3 seconds, with a skip option.
+
+Do not trap visitors in a loading animation.
+
+Respect reduced-motion preferences.
+
+## EDITION 02 — THE EDITOR
+
+This is the About section.
+
+Make it feel like reading the editor's personal note.
+
+Use this actual information:
+
+"Hi, I'm Suman. I design and build websites, and I help small businesses get found online."
+
+"I build websites, manage social media, and run Google and Meta ads for businesses that have little or no online presence."
+
+"I'm a new developer, so I'll be upfront: I'm early in my career, but my work is already live. Three client projects are online now, including a clinic, a sports foundation, and a football academy."
+
+Include:
+- Personal introduction.
+- Bangalore location.
+- Actual portrait assets.
+- A short editorial biography.
+- Personal working philosophy.
+
+Use the following existing assets when available:
+
+/images/projects/imeags/suman%201st%20pic.jpeg
+
+/images/projects/imeags/portrait-2-red.webp
+
+/images/projects/imeags/portrait-3-3d.webp
+
+Inspect the actual assets and decide which ones fit the publication best.
+
+Do not substitute random stock photos for my photographs.
+
+## EDITION 03 — THE INDEX
+
+This is the capabilities and services section.
+
+The headline:
+
+"PRODUCTION, EVOLVED."
+
+Supporting copy:
+
+"One partner for the website, the Google listing, the ads, and the social presence behind it."
+
+Build a visually sophisticated service index.
+
+Include these actual capabilities:
+
+### 01 — Websites that fit your business
+
+A custom, mobile-first site built around how customers actually find and choose you, not a template with your logo dropped in.
+
+### 02 — Found on Google
+
+Clear page structure, local search basics, and copy that answers the questions customers are already typing.
+
+### 03 — Ads that bring enquiries
+
+Google and Meta campaigns set up, measured, and adjusted to turn attention into calls and messages.
+
+### 04 — Social media handled
+
+A steady presence on the platforms your customers already use, without them having to chase every post.
+
+### 05 — Enquiries that land
+
+Contact forms, WhatsApp, appointment requests, and a simple follow-up flow so good leads do not sit unanswered.
+
+Design these like classified departments or sections of a publication.
+
+Use distinct numbering, editorial descriptions, and carefully designed hover interactions.
+
+Do not turn these into generic rounded service cards.
+
+## EDITION 04 — SELECTED WORKS
+
+This is the portfolio showcase.
+
+Headline:
+
+"REAL SITES. LIVE NOW."
+
+Show the three actual live client projects.
+
+Treat each project like an independent editorial feature.
+
+Use real website screenshots, actual logos, and available project assets.
+
+When necessary, inspect the live client websites and capture authentic website previews.
+
+Do not invent screenshots or fabricate interfaces.
+
+### PROJECT 01 — Zenvora Aesthetics
+
+Category: Aesthetic Clinic
+
+Year: 2026
+
+Website:
+https://www.zenvoraaesthetics.in/
+
+Actual description:
+
+"A premium aesthetic clinic website I designed and built — clean, soft-neutral skincare and clinic visuals for Zenvora Aesthetics in Indiranagar."
+
+Tags:
+- Aesthetic Clinic
+- Skincare
+- Web Design
+
+Give this project a refined, premium editorial composition.
+
+### PROJECT 02 — Kites Sports Foundation
+
+Year: 2025
+
+Website:
+https://www.kitessportsfoundation.in/
+
+Actual description:
+
+"Informational site for a sports foundation: programmes, events and community outreach in a bold, high-energy layout."
+
+Tags:
+- Web Development
+- Sports
+- Non-Profit
+
+Use the project's actual brand and visual identity wherever existing assets are available.
+
+### PROJECT 03 — Play 365 Titan FA
+
+Year: 2025
+
+Website:
+https://www.play365titanfa.in/
+
+Actual description:
+
+"Web portal for a football academy: news, fixtures and a talent showcase."
+
+Tags:
+- Web Development
+- Football
+- Academy Portal
+
+Use appropriate real visual previews.
+
+### Project interaction
+
+Experiment with:
+- Interactive project previews.
+- Hover-to-reveal website imagery.
+- Subtle screenshot movement.
+- Printed image frames.
+- Editorial annotations.
+- Project-specific typography.
+
+The project presentation should be premium, not a generic three-column grid.
+
+Every project must have a working external website link.
+
+## EDITION 05 — THE PRINTING PRESS
+
+This is my actual development and working process.
+
+Headline:
+
+"HOW WE WORK TOGETHER."
+
+Supporting copy:
+
+"A clear path from the first conversation to what happens after launch. Five stages, one person accountable for the whole build."
+
+Show five stages:
+
+### 01 — Brief
+
+We discuss your business goals, audience, and what success looks like.
+
+Keywords: Goals, Audience, Scope.
+
+### 02 — Design mockup
+
+I share a visual direction before writing a single line of code.
+
+Keywords: Direction, Layout, Review.
+
+### 03 — Build
+
+Fast, responsive development with clean, maintainable code.
+
+Keywords: Responsive, Performance, Clean code.
+
+### 04 — Launch and support
+
+Go live, then I help you keep the site updated and performing.
+
+Keywords: Go live, Handover, Support.
+
+### 05 — Grow
+
+We improve what the data shows: search, ads, content, and the next round of pages.
+
+Keywords: SEO, Content, Next round.
+
+Visual direction:
+
+Think of the five stages as a printing process, where a blank sheet gradually becomes a finished publication.
+
+Use excellent information hierarchy, subtle animation, and visual connections.
+
+## EDITION 06 — THE RATE CARD
+
+This is the pricing section.
+
+Headline:
+
+"THE RATE CARD."
+
+Present the following exact existing prices.
+
+Do not modify the pricing or invent additional packages.
+
+### LANDING PAGE
+
+₹9,999–₹13,999
+
+- Single-page scope — hero and CTA.
+- Mobile-responsive layout.
+- Contact form.
+- Fast turnaround.
+
+CTA: Get started.
+
+### STARTER SITE
+
+₹15,999–₹19,999
+
+- Up to 4 pages.
+- Mobile-responsive layout.
+- Standard design.
+- Contact form.
+
+CTA: Get started.
+
+### GROWTH SITE
+
+₹29,999–₹39,999
+
+- Up to 8 pages.
+- Booking / appointment integration.
+- Custom design.
+- Mobile-responsive layout.
+- Contact form.
+- Basic CMS.
+
+CTA: Get started.
+
+### CUSTOM BUILD
+
+₹50,000 and above
+
+- 10+ pages.
+- Fully custom design.
+- CMS + e-commerce / booking as needed.
+- Industry-specific features.
+- Mobile-responsive layout.
+- Contact form.
+
+CTA: Get started.
+
+Design the pricing section like a sophisticated newspaper advertisement and rate card.
+
+Use typography, rules, structured columns, editorial labels, and careful price hierarchy.
+
+The most comprehensive package may be visually distinguished without hiding the other options.
+
+Each CTA should direct to WhatsApp with a relevant prefilled enquiry.
+
+## EDITION 07 — THE COLOPHON
+
+This is the final contact section.
+
+Headline:
+
+"TELL ME WHAT YOUR BUSINESS NEEDS."
+
+Actual supporting copy:
+
+"Whether you are starting from scratch or replacing a site that no longer fits, send a short note. I will reply with a clear next step, a realistic timeline, and a price before any work begins."
+
+Include:
+- Bangalore, India.
+- Working with businesses anywhere.
+- Email contact.
+- WhatsApp contact.
+- A clear final CTA.
+- Publication-style credits.
+- Copyright information.
+
+Actual contact information:
+
+Email:
+sumankd0000@gmail.com
+
+WhatsApp:
+https://wa.me/918792009091
+
+Email link:
+mailto:sumankd0000@gmail.com?subject=Project%20Inquiry
+
+General WhatsApp enquiry:
+https://wa.me/918792009091?text=Hi%20Suman%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20website%20for%20my%20business
+
+Use a clear, memorable ending.
+
+Show:
+
+"© 2026 Suman · Websites, Ads & Social Media for Local Businesses"
+
+Include navigation back to the beginning.
+
+---
+
+# 07. MOTION AND INTERACTION DESIGN
+
+Use GSAP for sophisticated motion design.
+
+The website should have physical-feeling interactions.
+
+Explore:
+
+- Paper unfolding.
+- Sheet stacking.
+- Small parallax movements.
+- Editorial reveals.
+- Paper transitions.
+- Page-entry animations.
+- Image reveals.
+- Animated printing details.
+- Section-specific transitions.
+- Subtle interactive annotations.
+
+The animations should be inspired by the behaviour of physical publications.
+
+Do not animate everything.
+
+Avoid generic fade-in-on-scroll everywhere.
+
+Scrolling must remain intuitive and under the visitor's control.
+
+A persistent navigation index should let visitors jump between editions.
+
+Consider a subtle current-page indicator and animated folio progression.
+
+Add a custom pointer for desktop only if it genuinely enhances the experience.
+
+Never compromise text selection, button interactions, or accessibility for custom effects.
+
+---
+
+# 08. RESPONSIVE DESIGN
+
+The experience must be exceptional on desktop but completely usable on mobile.
+
+Desktop:
+- Immersive wooden desk environment.
+- Wide editorial spreads.
+- Sophisticated page layering.
+- Large imagery.
+- Detailed paper textures.
+
+Tablet:
+- Recompose layouts intelligently.
+- Preserve newspaper identity.
+- Reduce unnecessary depth effects.
+
+Mobile:
+- Single-column editorial reading experience.
+- Natural scrolling.
+- Lightweight paper texture.
+- Readable fonts.
+- Simplified physical effects.
+- Touch-friendly interactions.
+- No horizontal overflow.
+- No unnecessary animation delays.
+
+Do not simply scale down the desktop layout.
+
+Create a proper mobile art direction.
+
+---
+
+# 09. ENGINEERING REQUIREMENTS
+
+First inspect the existing local project and identify its current framework, dependencies, assets, and architecture.
+
+Reuse working components and assets where sensible.
+
+Do not assume a particular framework without inspecting the codebase.
+
+Recommended architecture:
+
+- ApplicationShell
+- WalnutDesk
+- IntroLoader
+- HeroFrontPage
+- PaperSheet
+- PaperTexture
+- EditorialGrid
+- Masthead
+- NewspaperNavigation
+- AboutSpread
+- CapabilitiesSpread
+- ProjectsSpread
+- ProcessSpread
+- PricingSpread
+- ContactColophon
+- Reusable typography and animation utilities
+
+Keep components maintainable.
+
+Use reusable CSS variables and design tokens.
+
+Use GSAP only where appropriate.
+
+Optimise:
+- Initial load.
+- Image formats.
+- Asset size.
+- Font loading.
+- Animation performance.
+- Texture rendering.
+- Layout stability.
+
+Use reduced-motion support and accessible semantic markup.
+
+Keep all real links functional.
+
+Do not introduce unnecessary dependencies.
+
+---
+
+# 10. QUALITY CONTROL
+
+This project is not complete when the code compiles.
+
+You must actually inspect the rendered website.
+
+Run the application and examine all sections.
+
+Test:
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+- Navigation.
+- All external project links.
+- Email and WhatsApp links.
+- Intro animation.
+- Scrolling.
+- Texture rendering.
+- Responsive typography.
+- Browser console errors.
+- Performance issues.
+
+Critically evaluate the result.
+
+Ask:
+
+1. Does the paper actually look like physical paper?
+2. Does the wood look like real walnut?
+3. Is the website recognisably an editorial newspaper?
+4. Does every spread have its own visual identity?
+5. Is the hero genuinely memorable?
+6. Is the typography beautiful and readable?
+7. Do the projects receive enough attention?
+8. Are pricing and services easy to understand?
+9. Is contacting Suman effortless?
+10. Does the website communicate professional credibility?
+11. Does mobile feel intentionally designed?
+12. Does the experience feel polished rather than gimmicky?
+
+Fix any problems discovered during this review.
+
+Do not stop at the first implementation.
+
+---
+
+# 11. NON-NEGOTIABLE RULES
+
+- Build a newspaper-style portfolio, not a conventional agency website.
+- Preserve the walnut desk environment.
+- Make the paper texture a first-class design element.
+- Avoid flat yellow backgrounds and generic grain overlays.
+- Do not use excessive distressing.
+- Do not make the design unreadable.
+- Do not use generic portfolio cards.
+- Do not invent projects or testimonials.
+- Do not invent business achievements.
+- Do not modify the actual prices.
+- Do not remove the contact information.
+- Do not use random stock photos instead of my real portraits.
+- Do not use placeholder content in the final product.
+- Do not neglect mobile.
+- Do not sacrifice usability for animation.
+- Do not merely provide instructions or a design plan.
+
+You must execute the implementation.
+
+---
+
+# THE FINAL VISION
+
+I want this portfolio to be remembered.
+
+Imagine someone opening a website and finding an entire publication resting on a dark walnut desk.
+
+They see the masthead.
+
+They discover the cover.
+
+They explore the editor's note.
+
+They read about the services.
+
+They discover the live client projects.
+
+They follow the production process.
+
+They reach the rate card.
+
+And finally, they find the colophon and contact details.
+
+Every part should feel like it belongs to the same beautifully printed publication.
+
+Make it tactile, cinematic, elegant, editorial, distinctive, technically excellent, and commercially effective.
+
+Think like an independent magazine art director.
+
+Build like a world-class creative developer.
+
+**The objective is not to make a website that looks like a newspaper. The objective is to make a newspaper that works like an exceptional website.**
+
+Begin by inspecting the current codebase, then build the complete experience.
+
+# TASK: CREATE A HIGH-REALISM VINTAGE NEWSPAPER PAPER TEXTURE
+
+Act as a world-class material designer, digital texture artist, and senior frontend engineer.
+
+I want you to substantially improve the paper texture used throughout my existing newspaper-style portfolio, "The Suman Edition".
+
+**The current paper texture is not convincing enough. I want it to look like actual aged newspaper stock photographed on a dark walnut wooden desk.**
+
+This task is primarily about material realism. Do not redesign the entire website or change its existing layouts, typography, content, navigation, or animations unnecessarily.
+
+## 1. THE VISUAL TARGET
+
+Imagine an old, premium newspaper that has been carefully preserved for several years.
+
+The paper should look:
+- Naturally aged.
+- Warm and slightly yellowed.
+- Fibrous and organic.
+- Subtly imperfect.
+- Matte and non-reflective.
+- Slightly irregular in colour.
+- Physically thick enough to create believable edge shadows.
+
+The result should resemble real vintage newspaper or archival editorial paper, not a digital beige background.
+
+Use a restrained palette of warm ivory, antique cream, muted parchment, and subtle natural yellowing.
+
+Avoid orange, dark brown, excessive sepia, and dirty-looking paper.
+
+## 2. BUILD THE TEXTURE IN MULTIPLE LAYERS
+
+Do not rely on a single noise filter.
+
+Create a layered material system.
+
+**Layer A — Base paper stock**
+
+Create a warm, naturally aged paper base with:
+- Subtle cream and ivory colour variation.
+- Organic brightness irregularities.
+- Soft tonal gradients.
+- Slightly darker areas near the edges.
+- Subtle variations in paper density.
+
+It must not look like a uniform solid colour.
+
+**Layer B — Fine paper grain**
+
+Add realistic microscopic surface details:
+- Fine irregular grain.
+- Tiny cellulose fibre patterns.
+- Extremely subtle surface speckles.
+- Organic paper-pulp variation.
+- Small imperfections visible at close range.
+
+The grain must look like paper fibres rather than digital static or television noise.
+
+**Layer C — Natural aging**
+
+Add sparse and irregular:
+- Tiny foxing spots.
+- Very subtle age stains.
+- Occasional pale discoloration.
+- Slightly darker corners.
+- Faint imperfections distributed organically.
+
+Keep the paper clean and elegant. Avoid making it look mouldy or severely damaged.
+
+**Layer D — Paper structure**
+
+Add very subtle physical characteristics:
+- Fine creases.
+- Occasional gentle fold marks.
+- Soft compression lines.
+- Slightly irregular edges.
+- Subtle edge thickness.
+
+These details should interact with the lighting naturally.
+
+Do not draw obvious dark lines across the paper.
+
+**Layer E — Lighting and depth**
+
+Make the paper feel like an actual object resting on the walnut desk.
+
+Implement:
+- Natural contact shadows.
+- Subtle directional illumination.
+- Gentle edge shading.
+- Very soft highlights.
+- A realistic paper-to-desk separation.
+- Slight ambient shadow underneath the sheet.
+
+The shadows should create physical depth without making the paper appear to float.
+
+## 3. MAKE IT LOOK LIKE REAL PAPER, NOT A TEXTURE FILTER
+
+This is critical.
+
+Avoid:
+- Uniform noise overlays.
+- Repeating grain patterns.
+- Obvious tiled textures.
+- Excessive blur.
+- Large random brown spots.
+- Excessive scratches.
+- Strong sepia filters.
+- Repetitive stains.
+- Overly distressed edges.
+- Cheap-looking CSS gradients.
+
+Use multiple scales of variation.
+
+The surface should look relatively smooth from normal viewing distance but reveal natural fibres and imperfections when viewed closely.
+
+The texture should be subtle enough that the newspaper remains beautiful and readable.
+
+## 4. TECHNICAL IMPLEMENTATION
+
+First inspect the existing PaperSheet and paper-related components, CSS, SVG filters, assets, and rendering pipeline.
+
+Improve the existing implementation rather than creating an unnecessary parallel system.
+
+Choose the most effective combination of:
+- CSS gradients.
+- SVG turbulence filters.
+- Procedural texture generation.
+- Optimized static raster texture assets, where useful.
+- Pseudo-elements and layered backgrounds.
+
+Keep the texture deterministic so it does not visibly change or flicker on rerenders.
+
+Allow subtle variations between different newspaper sheets through controlled texture seeds or variations.
+
+Do not regenerate large textures continuously.
+
+Keep the texture rendering efficient and compatible with modern desktop and mobile browsers.
+
+The material should scale naturally across different screen sizes and device pixel ratios.
+
+Avoid applying expensive filters to every text element.
+
+## 5. PRESERVE TEXT READABILITY
+
+The paper texture must never interfere with:
+- Headlines.
+- Paragraphs.
+- Small captions.
+- Newspaper metadata.
+- Images.
+- Buttons.
+- Links.
+
+Keep the texture behind all content.
+
+Use restrained contrast and opacity for the texture layers.
+
+Text must remain crisp.
+
+## 6. TEXTURE CONSISTENCY
+
+The same paper material should be used throughout the newspaper portfolio.
+
+However, avoid making every sheet look like an exact duplicate.
+
+Introduce extremely subtle variations in:
+- Grain distribution.
+- Age marks.
+- Edge shading.
+- Tonal variation.
+
+Maintain one consistent paper identity across all editions.
+
+The walnut desk background must remain visually consistent.
+
+## 7. VISUAL TESTING — DO NOT SKIP
+
+Before considering the work complete, inspect the actual rendered website.
+
+Evaluate the paper at:
+
+1. Very close zoom — fibres, grain, and tiny imperfections.
+2. Normal desktop viewing — overall natural paper appearance.
+3. Full newspaper view — paper colour and depth.
+4. Mobile view — texture quality and rendering performance.
+5. Dark walnut surroundings — natural contrast and physical lighting.
+
+Create a temporary isolated paper-texture preview if necessary so you can inspect the material without the surrounding website distracting you.
+
+Compare the result against real photographs of aged archival paper and vintage newspaper stock.
+
+Refine the implementation until it looks convincing.
+
+## 8. ACCEPTANCE CRITERIA
+
+The implementation is successful only when:
+
+- The paper no longer looks like a flat digital cream rectangle.
+- The material has believable organic surface variation.
+- Fine grain and fibres are subtle but visible.
+- Aging marks look natural and irregular.
+- The edges feel physical.
+- The paper appears to sit naturally on the walnut desk.
+- Text remains crisp and readable.
+- Different paper sheets feel related but not identical.
+- The texture does not cause noticeable performance problems.
+- Mobile rendering remains clean.
+
+**IMPORTANT: Do not stop after adding a noise overlay. Do not change the entire website to hide the weakness of the texture. Concentrate on making the paper material itself substantially more realistic.**
+
+Your goal is to make a visitor instinctively feel that they are looking at a real printed newspaper rather than a digital imitation.
+
+use canvas , get inspiration from there... and make good animated designs and i want you to take all the components from these places https://tympanus.net/ , https://codepen.io/

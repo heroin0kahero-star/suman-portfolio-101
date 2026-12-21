@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+:root {
+  --desk-walnut: #21140d;
+  --desk-walnut-deep: #130b07;
+  --desk-walnut-warm: #321e13;
+  --paper-ivory: #f4ead2;
+  --paper-cream: #ead8b1;
+  --paper-aged: #d4bc8c;
+  --paper-fibre: #f4e6c4;
+  --ink-primary: #1e1610;
+  --ink-secondary: #3f3124;
+  --ink-muted: #62503e;
+  --ink-rule: rgba(42, 30, 18, 0.28);
+  --ink-ornament: rgba(34, 22, 13, 0.86);
+  --accent-crimson: #8c2318;
+  --accent-crimson-hover: #701a11;
+
+  /* Mobile-first scroll geometry: 4px stage gutter + 20px wooden handle each side */
+  --sheet-w: min(1000px, calc(100vw - 48px));
+  --handle-w: 20px;
+  --roll-h: 30px;
+  --roll-overlap: calc(var(--roll-h) * 0.4);
+
+  /* Ornament frame inset + chapter side padding (tight on phones, generous from 640px) */
+  --frame-inset: 14px;
+  --chapter-pad: 14px;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --sheet-w: min(1000px, calc(100vw - 204px));
+    --handle-w: 80px;
+    --roll-h: clamp(36px, 5vw, 56px);
+    --frame-inset: 28px;
+    --chapter-pad: clamp(28px, 6vw, 72px);
+  }
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--desk-walnut);
+    color: var(--ink-primary);
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: rgba(140, 35, 24, 0.22);
+    color: #160e08;
+  }
+}
+
+.font-editorial {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.font-body {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-folio {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle archival letterpress ink bleed on large display headlines */
+.ink-press {
+  color: var(--ink-primary);
+  text-shadow:
+    0 0 0.6px rgba(30, 22, 16, 0.35),
+    0.4px 0.6px 0 rgba(255, 248, 232, 0.25);
+}
+
+.ink-press-crimson {
+  color: var(--accent-crimson);
+  text-shadow: 0 0 0.7px rgba(140, 35, 24, 0.38);
+}
+
+/* Halftone print photo integration on aged paper */
+.print-photo-blend {
+  filter: sepia(0.24) contrast(1.08) brightness(0.96);
+  mix-blend-mode: multiply;
+}
+
+/* Editorial drop cap */
+.editorial-dropcap::first-letter {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 800;
+  font-size: 3.35rem;
+  line-height: 0.84;
+  float: left;
+  padding-right: 0.55rem;
+  padding-top: 0.2rem;
+  color: var(--accent-crimson);
+}
+
+/* Torn-paper collage edge clip-paths */
+.torn-clip-a {
+  clip-path: polygon(
+    0% 1.5%, 6% 0.4%, 13% 1.8%, 21% 0.5%, 29% 1.6%, 38% 0.3%, 47% 1.4%, 56% 0.4%, 65% 1.7%, 74% 0.6%, 83% 1.5%, 92% 0.4%, 100% 1.4%,
+    99.3% 12%, 100% 24%, 99.1% 38%, 100% 52%, 99.2% 68%, 100% 82%, 99.4% 94%, 100% 98.8%,
+    92% 99.6%, 84% 98.2%, 75% 99.5%, 66% 98.4%, 57% 99.7%, 48% 98.5%, 39% 99.4%, 29% 98.3%, 20% 99.6%, 11% 98.4%, 3% 99.5%, 0% 98.6%,
+    0.7% 86%, 0% 72%, 0.8% 58%, 0.1% 43%, 0.7% 28%, 0.2% 14%
+  );
+}
+
+.torn-clip-b {
+  clip-path: polygon(
+    0.5% 0.8%, 9% 1.9%, 18% 0.3%, 27% 1.5%, 36% 0.6%, 46% 1.8%, 55% 0.5%, 64% 1.6%, 73% 0.4%, 82% 1.7%, 91% 0.5%, 99.6% 1.6%,
+    100% 16%, 99.1% 31%, 100% 47%, 99.2% 63%, 100% 79%, 99.3% 93%, 99.8% 99%,
+    90% 98.3%, 81% 99.6%, 71% 98.5%, 62% 99.7%, 52% 98.4%, 42% 99.5%, 33% 98.2%, 23% 99.6%, 14% 98.4%, 5% 99.4%, 0.2% 98.5%,
+    0.8% 82%, 0% 66%, 0.9% 50%, 0% 34%, 0.7% 18%
+  );
+}
+
+.torn-clip-c {
+  clip-path: polygon(
+    0% 1.2%, 8% 0.3%, 17% 1.7%, 26% 0.6%, 35% 1.9%, 45% 0.4%, 54% 1.5%, 63% 0.3%, 72% 1.6%, 81% 0.5%, 90% 1.7%, 100% 0.6%,
+    99.2% 15%, 100% 29%, 99.3% 45%, 100% 61%, 99.1% 77%, 100% 91%, 99.6% 99.2%,
+    91% 99.5%, 82% 98.1%, 73% 99.6%, 64% 98.3%, 54% 99.5%, 45% 98.4%, 35% 99.7%, 26% 98.3%, 16% 99.5%, 7% 98.2%, 0% 99.3%,
+    0.7% 84%, 0.1% 69%, 0.8% 53%, 0% 37%, 0.8% 21%
+  );
+}
+
+/* Unified parchment scroll geometry & organic SVG-masked deckled side edges */
+.parchment-scroll-assembly {
+  width: calc(var(--sheet-w) + (var(--handle-w) * 2));
+  max-width: 100%;
+}
+
+.parchment-sheet-shadow {
+  width: var(--sheet-w);
+  margin-top: calc(var(--roll-overlap) * -1);
+  margin-bottom: calc(var(--roll-overlap) * -1);
+  filter:
+    drop-shadow(0 20px 32px rgba(8, 4, 2, 0.72))
+    drop-shadow(0 5px 12px rgba(8, 4, 2, 0.52));
+}
+
+/* Exposed pale paper-fibre rim (~2px wider on left & right) behind aged parchment */
+.parchment-fibre-rim {
+  background-color: var(--paper-fibre);
+  opacity: 0.88;
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 600' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='deckle-rim' x='-4%25' y='0%25' width='108%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.025 0.055' numOctaves='4' seed='19' stitchTiles='stitch' result='noise'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='noise' scale='10' xChannelSelector='R' yChannelSelector='G'/%3E%3C/filter%3E%3C/defs%3E%3Crect x='9.5' y='-20' width='981' height='640' fill='white' filter='url(%23deckle-rim)'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 600' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='deckle-rim' x='-4%25' y='0%25' width='108%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.025 0.055' numOctaves='4' seed='19' stitchTiles='stitch' result='noise'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='noise' scale='10' xChannelSelector='R' yChannelSelector='G'/%3E%3C/filter%3E%3C/defs%3E%3Crect x='9.5' y='-20' width='981' height='640' fill='white' filter='url(%23deckle-rim)'/%3E%3C/svg%3E");
+  -webkit-mask-repeat: repeat-y;
+  mask-repeat: repeat-y;
+  -webkit-mask-size: 100% 600px;
+  mask-size: 100% 600px;
+}
+
+/* Primary aged parchment sheet masked by the matching organic deckled SVG edge */
+.parchment-deckled-sheet {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 600' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='deckle-body' x='-4%25' y='0%25' width='108%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.025 0.055' numOctaves='4' seed='19' stitchTiles='stitch' result='noise'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='noise' scale='10' xChannelSelector='R' yChannelSelector='G'/%3E%3C/filter%3E%3C/defs%3E%3Crect x='11.5' y='-20' width='977' height='640' fill='white' filter='url(%23deckle-body)'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 600' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='deckle-body' x='-4%25' y='0%25' width='108%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.025 0.055' numOctaves='4' seed='19' stitchTiles='stitch' result='noise'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='noise' scale='10' xChannelSelector='R' yChannelSelector='G'/%3E%3C/filter%3E%3C/defs%3E%3Crect x='11.5' y='-20' width='977' height='640' fill='white' filter='url(%23deckle-body)'/%3E%3C/svg%3E");
+  -webkit-mask-repeat: repeat-y;
+  mask-repeat: repeat-y;
+  -webkit-mask-size: 100% 600px;
+  mask-size: 100% 600px;
+}
+
+/* Torn parchment fringe between the paper roll cylinder and wooden collar discs */
+.roll-fringe-left {
+  clip-path: polygon(
+    0% 4%, 100% 0%, 100% 100%, 0% 96%,
+    38% 84%, 10% 70%, 44% 56%, 12% 42%, 40% 26%, 8% 14%
+  );
+}
+
+.roll-fringe-right {
+  clip-path: polygon(
+    0% 0%, 100% 4%, 64% 16%, 94% 30%, 58% 45%, 92% 60%, 60% 74%, 90% 88%, 100% 96%, 0% 100%
+  );
+}
+
+/* Victorian ink press integration for filigree ornaments */
+.victorian-ink-ornament {
+  mix-blend-mode: multiply;
+  filter: url(#ink-bleed);
+  pointer-events: none;
+  user-select: none;
+}
+
+.scroll-chapter {
+  scroll-margin-top: 24px;
+}
+
+.scroll-chapter-pad {
+  padding-left: var(--chapter-pad);
+  padding-right: var(--chapter-pad);
+}
+
+/* Custom desktop cursor hiding when interactive ink cursor is active */
+@media (hover: hover) and (pointer: fine) {
+  .ink-cursor-active,
+  .ink-cursor-active * {
+    cursor: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-roll-cylinder {
+    transform: scaleY(1) !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
