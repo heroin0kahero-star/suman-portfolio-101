@@ -65,7 +65,7 @@ export default function App() {
       />
 
       {introDone && (
-        <div className="fixed z-[60] right-4 bottom-7 sm:right-6 sm:bottom-9 pb-[env(safe-area-inset-bottom)]">
+        <div className="fixed z-[60] right-4 top-4 sm:right-6 sm:top-6 pt-[env(safe-area-inset-top)]">
           <SecondSiteButton variant="pill" />
         </div>
       )}

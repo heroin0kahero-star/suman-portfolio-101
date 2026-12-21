@@ -20,7 +20,7 @@ export const SecondSiteButton: React.FC<SecondSiteButtonProps> = ({
   className = '',
 }) => {
   const base =
-    'ink-btn font-second font-extrabold uppercase items-center justify-center gap-2 min-h-[44px] select-none';
+    'ink-btn font-second font-extrabold uppercase items-center justify-center min-h-[44px] select-none';
 
   const drips = (
     <>
@@ -34,10 +34,10 @@ export const SecondSiteButton: React.FC<SecondSiteButtonProps> = ({
       <a
         href={SECOND_SITE_URL}
         aria-label="Enter the second design of Suman's portfolio"
-        className={`${base} px-6 py-3 text-xs tracking-[0.1em] ${className}`}
+        className={`${base} gap-1.5 px-4 py-2 text-[10px] tracking-[0.08em] ${className}`}
       >
         <span className="ink-btn__label">Site 2.0</span>
-        <ArrowUpRight className="ink-btn__arrow w-4 h-4" aria-hidden="true" />
+        <ArrowUpRight className="ink-btn__arrow w-3.5 h-3.5" aria-hidden="true" />
         {drips}
       </a>
     );
@@ -46,7 +46,7 @@ export const SecondSiteButton: React.FC<SecondSiteButtonProps> = ({
   return (
     <a
       href={SECOND_SITE_URL}
-      className={`${base} w-full sm:w-auto px-10 py-5 text-sm sm:text-base tracking-[0.08em] ${className}`}
+      className={`${base} gap-2 w-full sm:w-auto px-10 py-5 text-sm sm:text-base tracking-[0.08em] ${className}`}
     >
       <span className="ink-btn__label">Enter the Second Site</span>
       <ArrowUpRight className="ink-btn__arrow w-5 h-5" aria-hidden="true" />
