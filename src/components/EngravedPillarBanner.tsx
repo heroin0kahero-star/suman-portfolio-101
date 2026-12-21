@@ -97,7 +97,7 @@ export const EngravedPillarBanner: React.FC<EngravedPillarBannerProps> = ({
   return (
     <div className="max-w-2xl mx-auto text-center">
       {kicker && (
-        <p className="mb-2 text-[11px] font-folio uppercase tracking-[0.14em] sm:tracking-[0.2em] text-[#8C2318] font-medium">
+        <p className="mb-2 text-[0.6875rem] font-folio uppercase tracking-[0.14em] sm:tracking-[0.2em] text-[#8C2318] font-medium">
           {kicker}
         </p>
       )}

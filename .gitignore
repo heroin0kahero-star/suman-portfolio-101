@@ -8,3 +8,4 @@ coverage/
 !.env.example
 
 .suman-code/
+.vercel

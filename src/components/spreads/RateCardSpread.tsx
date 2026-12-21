@@ -84,7 +84,7 @@ export const RateCardSpread: React.FC<RateCardSpreadProps> = ({ onNavigateEditio
                     isEven ? 'lg:order-1' : 'lg:order-2'
                   }`}
                 >
-                  <ul className={`space-y-2 text-sm sm:text-[15px] ${inkBody}`}>
+                  <ul className={`space-y-2 text-sm sm:text-[0.9375rem] ${inkBody}`}>
                     {tier.features.map((feat) => (
                       <li key={feat} className="flex items-start gap-2.5 leading-snug">
                         <span aria-hidden="true" className={`${tinted ? 'text-[#0E0805]' : 'text-[#8C2318]'} font-bold`}>

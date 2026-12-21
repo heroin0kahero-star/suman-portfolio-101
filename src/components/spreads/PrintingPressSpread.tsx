@@ -27,7 +27,7 @@ export const PrintingPressSpread: React.FC<PrintingPressSpreadProps> = ({
 
       {/* Interactive Ink-to-Press Progress Track */}
       <div className="mt-6">
-        <div className="flex items-center justify-between text-[11px] font-folio uppercase tracking-[0.14em] text-[#594838] mb-2">
+        <div className="flex items-center justify-between text-[0.6875rem] font-folio uppercase tracking-[0.14em] text-[#594838] mb-2">
           <span>
             Press Stage {PROCESS_STAGES[activeIndex].num} · {PROCESS_STAGES[activeIndex].pressStep}
           </span>
@@ -97,7 +97,7 @@ export const PrintingPressSpread: React.FC<PrintingPressSpreadProps> = ({
                     isEven ? 'lg:order-1' : 'lg:order-2'
                   }`}
                 >
-                  <p className="text-base sm:text-[17px] leading-relaxed text-[#3F3124] max-w-prose">
+                  <p className="text-base sm:text-[1.0625rem] leading-relaxed text-[#3F3124] max-w-prose">
                     {stage.description}
                   </p>
 

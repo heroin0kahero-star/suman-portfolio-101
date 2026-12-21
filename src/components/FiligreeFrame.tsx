@@ -13,7 +13,7 @@ const CornerFiligree: React.FC<{ className?: string }> = ({ className = '' }) =>
     height={420}
     aria-hidden="true"
     draggable={false}
-    className={`victorian-ink-ornament w-[52px] h-[53px] sm:w-[66px] sm:h-[67px] opacity-88 ${className}`}
+    className={`victorian-ink-ornament w-[calc(52*var(--u))] h-[calc(53*var(--u))] sm:w-[calc(66*var(--u))] sm:h-[calc(67*var(--u))] opacity-88 ${className}`}
   />
 );
 
@@ -39,7 +39,7 @@ const MiniCrestRule: React.FC<{ edge: 'top' | 'bottom' }> = ({ edge }) => {
             background: 'linear-gradient(90deg, rgba(34,22,13,0.75) 60%, rgba(34,22,13,0.18) 100%)',
           }}
         />
-        <span className="w-[78px] sm:w-[100px] shrink-0" />
+        <span className="w-[calc(78*var(--u))] sm:w-[calc(100*var(--u))] shrink-0" />
         <span
           className="h-[1.5px] flex-1"
           style={{
@@ -56,7 +56,7 @@ const MiniCrestRule: React.FC<{ edge: 'top' | 'bottom' }> = ({ edge }) => {
             background: 'linear-gradient(90deg, rgba(34,22,13,0.48) 60%, transparent 100%)',
           }}
         />
-        <span className="w-[82px] sm:w-[104px] shrink-0" />
+        <span className="w-[calc(82*var(--u))] sm:w-[calc(104*var(--u))] shrink-0" />
         <span
           className="h-[0.5px] flex-1"
           style={{
@@ -79,7 +79,7 @@ const MiniCrestRule: React.FC<{ edge: 'top' | 'bottom' }> = ({ edge }) => {
           height={127}
           aria-hidden="true"
           draggable={false}
-          className="victorian-ink-ornament w-[76px] h-[22px] sm:w-[96px] sm:h-[28px] opacity-88"
+          className="victorian-ink-ornament w-[calc(76*var(--u))] h-[calc(22*var(--u))] sm:w-[calc(96*var(--u))] sm:h-[calc(28*var(--u))] opacity-88"
         />
       </div>
     </div>
@@ -92,7 +92,7 @@ export const FiligreeFrame: React.FC<FiligreeFrameProps> = ({
 }) => {
   return (
     <div
-      className={`relative p-6 sm:p-8 [--fc-size:52px] [--fc-off:5.2px] sm:[--fc-size:66px] sm:[--fc-off:6.6px] ${className}`}
+      className={`relative p-6 sm:p-8 [--fc-size:calc(52*var(--u))] [--fc-off:5.2px] sm:[--fc-size:calc(66*var(--u))] sm:[--fc-off:6.6px] ${className}`}
     >
       {/* Four symmetrical Victorian ink corners */}
       <CornerFiligree className="absolute top-0 left-0" />

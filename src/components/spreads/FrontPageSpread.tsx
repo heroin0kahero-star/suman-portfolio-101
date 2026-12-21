@@ -48,7 +48,7 @@ export const FrontPageSpread: React.FC<FrontPageSpreadProps> = ({
     <div ref={rootRef} className="px-5 py-6 sm:px-8 sm:py-8 text-[#1E1610]">
       {/* Masthead */}
       <header className="text-center border-b-2 border-[#1E1610] pb-4 pt-4">
-        <div className="flex flex-wrap items-center justify-center sm:justify-between gap-2 text-[11px] font-folio tracking-[0.14em] uppercase text-[#594838] pb-2 border-b border-[#1E1610]/25 px-6 sm:px-10">
+        <div className="flex flex-wrap items-center justify-center sm:justify-between gap-2 text-[0.6875rem] font-folio tracking-[0.14em] uppercase text-[#594838] pb-2 border-b border-[#1E1610]/25 px-6 sm:px-10">
           <span>Scroll I · Vol. I</span>
           <span>Bangalore, India</span>
           <span>Published 2026</span>
@@ -116,7 +116,7 @@ export const FrontPageSpread: React.FC<FrontPageSpreadProps> = ({
 
           {/* Live Client Dispatch Strip (Zero-Pill Clean Typographic References) */}
           <div className="mt-6 pt-4 border-t border-double border-[#1E1610]/35">
-            <p className="text-[11px] font-folio uppercase tracking-[0.15em] text-[#594838] mb-2">
+            <p className="text-[0.6875rem] font-folio uppercase tracking-[0.15em] text-[#594838] mb-2">
               In This Issue · Selected Live Editions
             </p>
             <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs sm:text-sm font-editorial font-semibold text-[#1E1610]">
@@ -142,15 +142,15 @@ export const FrontPageSpread: React.FC<FrontPageSpreadProps> = ({
 
         {/* Right Column: Filigree Archival WANTED Poster Frame */}
         <div ref={wantedRef} className="lg:col-span-5 min-w-0 flex flex-col">
-          <FiligreeFrame className="flex flex-col justify-between bg-[#EAD8B1]/35 w-full !pt-[30px] !pb-[26px] lg:w-[min(366px,calc(100%_+_20px))] lg:min-h-[624px] lg:-ml-[20px]">
+          <FiligreeFrame className="flex flex-col justify-between bg-[#EAD8B1]/35 w-full !pt-[calc(30*var(--u))] !pb-[calc(26*var(--u))] lg:w-[min(calc(366*var(--u)),calc(100%_+_20px))] lg:flex-1 lg:-ml-[calc(20*var(--u))]">
             <div className="text-center border-b border-[#1E1610]/35 pb-2.5">
-              <p className="font-folio text-[10px] tracking-[0.26em] uppercase text-[#594838]">
+              <p className="font-folio text-[0.625rem] tracking-[0.26em] uppercase text-[#594838]">
                 Archival Notice · No. 2026-BLR
               </p>
               <h3 className="mt-1 font-editorial font-black text-4xl sm:text-[2.65rem] tracking-[0.06em] leading-none ink-press-crimson">
                 WANTED
               </h3>
-              <p className="mt-1.5 text-[11px] font-folio uppercase tracking-[0.14em] text-[#2A1E12]">
+              <p className="mt-1.5 text-[0.6875rem] font-folio uppercase tracking-[0.14em] text-[#2A1E12]">
                 To Build Your Next Local Business Website
               </p>
             </div>
@@ -177,7 +177,7 @@ export const FrontPageSpread: React.FC<FrontPageSpreadProps> = ({
               {/* Subtle print registration corner marks */}
               <span
                 aria-hidden="true"
-                className="absolute bottom-2 right-2 px-2 py-0.5 bg-[#F4EAD2]/90 border border-[#1E1610]/40 font-folio text-[10px] tracking-wider uppercase text-[#1E1610]"
+                className="absolute bottom-2 right-2 px-2 py-0.5 bg-[#F4EAD2]/90 border border-[#1E1610]/40 font-folio text-[0.625rem] tracking-wider uppercase text-[#1E1610]"
               >
                 Live Portfolio
               </span>

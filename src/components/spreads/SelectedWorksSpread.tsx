@@ -66,7 +66,7 @@ const ProjectCollageClip: React.FC<{
                 aria-hidden="true"
                 className="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3 bg-gradient-to-t from-[#1E1610]/75 via-transparent to-transparent"
               >
-                <span className="font-folio text-[11px] uppercase tracking-widest text-[#F4EAD2]">
+                <span className="font-folio text-[0.6875rem] uppercase tracking-widest text-[#F4EAD2]">
                   {project.inkNote}
                 </span>
                 <div
@@ -87,7 +87,7 @@ const ProjectCollageClip: React.FC<{
             }`}
           >
             {/* Top Metadata (Zero-Pill typographic format) */}
-            <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-[#1E1610]/20 text-[11px] font-folio uppercase tracking-[0.14em] text-[#594838] tabular-nums">
+            <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-[#1E1610]/20 text-[0.6875rem] font-folio uppercase tracking-[0.14em] text-[#594838] tabular-nums">
               <span>
                 {project.num} · {project.year}
               </span>

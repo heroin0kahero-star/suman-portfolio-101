@@ -43,7 +43,7 @@ export const IndexSpread: React.FC<IndexSpreadProps> = ({ onNavigateEdition }) =
                 >
                   {cap.num}
                 </span>
-                <span className="text-[11px] font-folio uppercase tracking-wider text-[#594838]">
+                <span className="text-[0.6875rem] font-folio uppercase tracking-wider text-[#594838]">
                   {cap.department}
                 </span>
               </div>
@@ -55,7 +55,7 @@ export const IndexSpread: React.FC<IndexSpreadProps> = ({ onNavigateEdition }) =
               </div>
 
               <div className="lg:col-span-6 min-w-0">
-                <p className="text-sm sm:text-[15px] leading-relaxed text-[#3F3124]">
+                <p className="text-sm sm:text-[0.9375rem] leading-relaxed text-[#3F3124]">
                   {cap.description}
                 </p>
               </div>

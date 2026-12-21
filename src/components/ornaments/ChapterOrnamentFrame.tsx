@@ -17,7 +17,7 @@ const CornerInkOrnament: React.FC<{ className?: string }> = ({ className = '' })
     height={420}
     aria-hidden="true"
     draggable={false}
-    className={`victorian-ink-ornament w-[58px] h-[59px] sm:w-[88px] sm:h-[89px] md:w-[110px] md:h-[111px] opacity-85 ${className}`}
+    className={`victorian-ink-ornament w-[calc(58*var(--u))] h-[calc(59*var(--u))] sm:w-[calc(88*var(--u))] sm:h-[calc(89*var(--u))] md:w-[calc(110*var(--u))] md:h-[calc(111*var(--u))] opacity-85 ${className}`}
   />
 );
 
@@ -52,7 +52,7 @@ const HorizontalRuleWithCrest: React.FC<{ edge: 'top' | 'bottom' }> = ({ edge })
             background: 'linear-gradient(90deg, rgba(34,22,13,0.72) 0%, rgba(34,22,13,0.12) 100%)',
           }}
         />
-        <span className="w-[90px] sm:w-[144px] md:w-[172px] shrink-0" />
+        <span className="w-[calc(90*var(--u))] sm:w-[calc(144*var(--u))] md:w-[calc(172*var(--u))] shrink-0" />
         <span
           className="h-[1.5px] w-3 sm:w-10"
           style={{
@@ -74,7 +74,7 @@ const HorizontalRuleWithCrest: React.FC<{ edge: 'top' | 'bottom' }> = ({ edge })
             background: 'linear-gradient(90deg, rgba(34,22,13,0.48) 0%, transparent 100%)',
           }}
         />
-        <span className="w-[94px] sm:w-[148px] md:w-[176px] shrink-0" />
+        <span className="w-[calc(94*var(--u))] sm:w-[calc(148*var(--u))] md:w-[calc(176*var(--u))] shrink-0" />
         <span
           className="h-[0.5px] w-2.5 sm:w-8"
           style={{
@@ -98,7 +98,7 @@ const HorizontalRuleWithCrest: React.FC<{ edge: 'top' | 'bottom' }> = ({ edge })
           height={127}
           aria-hidden="true"
           draggable={false}
-          className="victorian-ink-ornament w-[92px] h-[27px] sm:w-[136px] sm:h-[39px] md:w-[164px] md:h-[47px] opacity-88"
+          className="victorian-ink-ornament w-[calc(92*var(--u))] h-[calc(27*var(--u))] sm:w-[calc(136*var(--u))] sm:h-[calc(39*var(--u))] md:w-[calc(164*var(--u))] md:h-[calc(47*var(--u))] opacity-88"
         />
       </div>
     </div>
@@ -143,7 +143,7 @@ export const ChapterOrnamentFrame: React.FC<ChapterOrnamentFrameProps> = ({
     <section
       ref={sectionRef}
       id={id}
-      className={`scroll-chapter scroll-chapter-pad relative [--c-size:58px] [--rule-off:5.8px] sm:[--c-size:88px] sm:[--rule-off:8.8px] md:[--c-size:110px] md:[--rule-off:11px] ${className}`}
+      className={`scroll-chapter scroll-chapter-pad relative [--c-size:calc(58*var(--u))] [--rule-off:5.8px] sm:[--c-size:calc(88*var(--u))] sm:[--rule-off:8.8px] md:[--c-size:calc(110*var(--u))] md:[--rule-off:11px] ${className}`}
       style={{
         paddingTop: isFirstChapter ? 'calc(var(--roll-overlap) + 64px)' : '62px',
         paddingBottom: isLastChapter
@@ -218,7 +218,7 @@ export const ChapterOrnamentFrame: React.FC<ChapterOrnamentFrameProps> = ({
               height={440}
               aria-hidden="true"
               draggable={false}
-              className="hidden md:block victorian-ink-ornament absolute top-1/2 -translate-y-1/2 w-[38px] h-[122px] opacity-82"
+              className="hidden md:block victorian-ink-ornament absolute top-1/2 -translate-y-1/2 w-[calc(38*var(--u))] h-[calc(122*var(--u))] opacity-82"
               style={{ left: 'calc(var(--rule-off) - 16px)' }}
             />
             <img
@@ -228,7 +228,7 @@ export const ChapterOrnamentFrame: React.FC<ChapterOrnamentFrameProps> = ({
               height={440}
               aria-hidden="true"
               draggable={false}
-              className="hidden md:block victorian-ink-ornament absolute top-1/2 -translate-y-1/2 scale-x-[-1] w-[38px] h-[122px] opacity-82"
+              className="hidden md:block victorian-ink-ornament absolute top-1/2 -translate-y-1/2 scale-x-[-1] w-[calc(38*var(--u))] h-[calc(122*var(--u))] opacity-82"
               style={{ right: 'calc(var(--rule-off) - 16px)' }}
             />
           </>
@@ -242,7 +242,7 @@ export const ChapterOrnamentFrame: React.FC<ChapterOrnamentFrameProps> = ({
       {showBottomDivider && (
         <div
           aria-hidden="true"
-          className="relative z-20 mt-[28px] h-[28px] flex items-center justify-center pointer-events-none select-none"
+          className="relative z-20 mt-[calc(28*var(--u))] h-[calc(28*var(--u))] flex items-center justify-center pointer-events-none select-none"
         >
           <img
             src="/ornaments/fleuron.webp"
@@ -251,7 +251,7 @@ export const ChapterOrnamentFrame: React.FC<ChapterOrnamentFrameProps> = ({
             height={127}
             aria-hidden="true"
             draggable={false}
-            className="victorian-ink-ornament w-[84px] h-[24px] opacity-75"
+            className="victorian-ink-ornament w-[calc(84*var(--u))] h-[calc(24*var(--u))] opacity-75"
           />
         </div>
       )}

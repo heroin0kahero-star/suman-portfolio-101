@@ -25,15 +25,26 @@
   /* Ornament frame inset + chapter side padding (tight on phones, generous from 640px) */
   --frame-inset: 14px;
   --chapter-pad: 14px;
+
+  /* ONE design pixel, scaled with the sheet. 1px on phones/tablets/small laptops
+     (viewport <= 1204px), growing to 1.4px as the sheet widens to its 1400px cap. */
+  --u: clamp(1px, calc((100vw - 204px) / 1000), 1.4px);
+}
+
+/* Root font-size grows at HALF the rate of the sheet, so type gets bigger on wide
+   laptops without turning into a zoomed-in page. 1rem (16px by default) up to a
+   1204px viewport, ~18.6px at 1534px, 19.2px max. Tailwind's rem utilities follow it. */
+html {
+  font-size: calc(1rem + (var(--u) - 1px) * 8);
 }
 
 @media (min-width: 640px) {
   :root {
-    --sheet-w: min(1000px, calc(100vw - 204px));
+    --sheet-w: min(1400px, calc(100vw - 204px));   /* was min(1000px, …) */
     --handle-w: 80px;
-    --roll-h: clamp(36px, 5vw, 56px);
-    --frame-inset: 28px;
-    --chapter-pad: clamp(28px, 6vw, 72px);
+    --roll-h: clamp(36px, 5vw, calc(56 * var(--u)));     /* was clamp(36px, 5vw, 56px) */
+    --frame-inset: calc(28 * var(--u));                  /* was 28px */
+    --chapter-pad: clamp(28px, 6vw, calc(72 * var(--u))); /* was clamp(28px, 6vw, 72px) */
   }
 }
 

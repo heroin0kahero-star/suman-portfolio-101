@@ -22,7 +22,7 @@ export const EditorSpread: React.FC<EditorSpreadProps> = ({ onNavigateEdition })
             Built directly, priced honestly, and live for real businesses.
           </h3>
 
-          <div className="mt-6 space-y-5 text-[15px] sm:text-base leading-[1.78] text-[#2A1E12] max-w-prose">
+          <div className="mt-6 space-y-5 text-[0.9375rem] sm:text-base leading-[1.78] text-[#2A1E12] max-w-prose">
             <p className="editorial-dropcap">
               Hi, I&apos;m Suman. I design and build websites, and I help small businesses get
               found online.
@@ -80,7 +80,7 @@ export const EditorSpread: React.FC<EditorSpreadProps> = ({ onNavigateEdition })
 
         {/* Margin Column (~30%): Authentic Portraits & Archival Figure Caption */}
         <aside className="lg:col-span-4 min-w-0 border-t lg:border-t-0 lg:border-l border-[#1E1610]/20 pt-6 lg:pt-0 lg:pl-7">
-          <div className="border border-[#1E1610]/30 p-2 bg-[#EAD8B1]/45 w-full max-w-[280px] mx-auto lg:mx-0 lg:max-w-[252px]">
+          <div className="border border-[#1E1610]/30 p-2 bg-[#EAD8B1]/45 w-full max-w-[280px] mx-auto lg:mx-0 lg:max-w-[calc(252*var(--u))]">
             <div className="relative aspect-[4/4.3] overflow-hidden bg-[#E5D3A8]">
               {!imgError ? (
                 <img
@@ -103,7 +103,7 @@ export const EditorSpread: React.FC<EditorSpreadProps> = ({ onNavigateEdition })
               )}
             </div>
 
-            <div className="mt-2.5 flex flex-wrap items-center justify-between gap-x-2 gap-y-1 text-[11px] font-folio text-[#594838]">
+            <div className="mt-2.5 flex flex-wrap items-center justify-between gap-x-2 gap-y-1 text-[0.6875rem] font-folio text-[#594838]">
               <span>{useAltPortrait ? 'Fig. 2B — Studio 3D Plate' : 'Fig. 2A — Editor Portrait'}</span>
               <button
                 type="button"

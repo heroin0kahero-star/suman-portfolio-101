@@ -49,7 +49,7 @@ export const ColophonSpread: React.FC<ColophonSpreadProps> = ({
 
             <a
               href={CONTACT.emailLink}
-              className="inline-flex w-full sm:w-auto justify-center items-center gap-2 px-4 sm:px-5 py-3 border border-[#1E1610] text-[#1E1610] text-[13px] sm:text-sm break-all sm:break-normal font-medium rounded-sm hover:bg-[#1E1610] hover:text-[#F4EAD2] transition-colors"
+              className="inline-flex w-full sm:w-auto justify-center items-center gap-2 px-4 sm:px-5 py-3 border border-[#1E1610] text-[#1E1610] text-[0.8125rem] sm:text-sm break-all sm:break-normal font-medium rounded-sm hover:bg-[#1E1610] hover:text-[#F4EAD2] transition-colors"
             >
               <Mail className="w-4 h-4" aria-hidden="true" />
               <span>{CONTACT.email}</span>
