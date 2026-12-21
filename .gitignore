@@ -9,3 +9,6 @@ coverage/
 
 .suman-code/
 .vercel
+
+# Raw site-two source dropped beside this repo by Suman; not part of site one.
+/suman portfolio/

@@ -105,6 +105,14 @@ export const EDITIONS: EditionMeta[] = [
   },
 ];
 
+/**
+ * Where the "second design" lives. Same domain, sub-path, so the button is a
+ * plain full-page navigation. Override with VITE_SECOND_SITE_URL (e.g. the
+ * standalone Vercel URL) if the second site is hosted separately.
+ */
+export const SECOND_SITE_URL: string =
+  (import.meta.env.VITE_SECOND_SITE_URL as string | undefined) || '/second/';
+
 export const CONTACT = {
   name: 'Suman',
   location: 'Thalaghattapura, Bangalore, India',

@@ -4,6 +4,7 @@ import { WalnutDesk } from './components/WalnutDesk';
 import { CircularStampLoader } from './components/CircularStampLoader';
 import { ParchmentScrollStage } from './components/ParchmentScrollStage';
 import { InteractiveInkCursor } from './components/InteractiveInkCursor';
+import { SecondSiteButton } from './components/SecondSiteButton';
 
 export default function App() {
   const [introDone, setIntroDone] = useState(false);
@@ -62,6 +63,12 @@ export default function App() {
         onScrollProgressChange={setScrollProgress}
         onJumpToChapter={handleJumpToChapter}
       />
+
+      {introDone && (
+        <div className="fixed z-[60] right-3 bottom-3 sm:right-5 sm:bottom-5 pb-[env(safe-area-inset-bottom)]">
+          <SecondSiteButton variant="pill" />
+        </div>
+      )}
     </div>
   );
 }

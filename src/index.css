@@ -231,3 +231,91 @@ html {
     scroll-behavior: auto !important;
   }
 }
+
+/* ───────── Second-site entry button (orange glow, neo-brutalist) ───────── */
+.font-second {
+  font-family: 'Barlow', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.second-site-btn {
+  --glow: 242, 125, 38; /* #F27D26 — accent of the second site */
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #f27d26;
+  color: #000;
+  border: 2px solid #000;
+  border-radius: 0;
+  box-shadow:
+    4px 4px 0 #000,
+    0 0 16px 2px rgba(var(--glow), 0.55),
+    0 0 36px 8px rgba(var(--glow), 0.3);
+  animation: second-site-glow 2.4s ease-in-out infinite;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.second-site-btn::before {
+  /* light sweep */
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 -60%;
+  width: 45%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+  transform: skewX(-18deg);
+  animation: second-site-sweep 3.2s ease-in-out infinite;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.second-site-btn:hover,
+.second-site-btn:focus-visible {
+  background: #ff9340;
+  transform: translate(-2px, -2px);
+  box-shadow:
+    6px 6px 0 #000,
+    0 0 22px 5px rgba(var(--glow), 0.85),
+    0 0 56px 16px rgba(var(--glow), 0.5);
+}
+
+.second-site-btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 #000, 0 0 14px 2px rgba(var(--glow), 0.6);
+}
+
+.second-site-btn:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 3px;
+}
+
+@keyframes second-site-glow {
+  0%,
+  100% {
+    box-shadow:
+      4px 4px 0 #000,
+      0 0 16px 2px rgba(var(--glow), 0.55),
+      0 0 36px 8px rgba(var(--glow), 0.3);
+  }
+  50% {
+    box-shadow:
+      4px 4px 0 #000,
+      0 0 24px 6px rgba(var(--glow), 0.9),
+      0 0 60px 16px rgba(var(--glow), 0.5);
+  }
+}
+
+@keyframes second-site-sweep {
+  0%,
+  55% {
+    left: -60%;
+  }
+  100% {
+    left: 130%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .second-site-btn::before {
+    display: none;
+  }
+}

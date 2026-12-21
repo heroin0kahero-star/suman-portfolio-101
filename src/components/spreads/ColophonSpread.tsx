@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowUpRight, Mail, RotateCcw } from 'lucide-react';
 import { CONTACT, EditionId } from '../../data/editionContent';
 import { EngravedPillarBanner } from '../EngravedPillarBanner';
+import { SecondSiteButton } from '../SecondSiteButton';
 
 interface ColophonSpreadProps {
   onNavigateEdition: (id: EditionId) => void;
@@ -54,6 +55,19 @@ export const ColophonSpread: React.FC<ColophonSpreadProps> = ({
               <Mail className="w-4 h-4" aria-hidden="true" />
               <span>{CONTACT.email}</span>
             </a>
+          </div>
+
+          {/* Entry to the second design */}
+          <div className="mt-10 border-t-2 border-dashed border-[#1E1610]/35 pt-6">
+            <p className="text-xs font-folio uppercase tracking-[0.16em] text-[#8C2318]">
+              Another Edition
+            </p>
+            <p className="mt-2 text-base leading-relaxed text-[#2A1E12] max-w-prose">
+              Prefer a modern, fast-moving look? The same studio, drawn a second way.
+            </p>
+            <div className="mt-4 pb-2">
+              <SecondSiteButton />
+            </div>
           </div>
         </div>
 

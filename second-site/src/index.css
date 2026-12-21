@@ -1,0 +1,304 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Inter+Tight:wght@900&family=Barlow:wght@300;400;500;600;700&family=Instrument+Serif:ital,wght@0,400;1,400&family=Montserrat:wght@400;500;700;800&family=Syne:wght@400;500;700;800&family=Space+Grotesk:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Instrument Serif", serif;
+  --font-body: "Barlow", sans-serif;
+  --font-sans: "Barlow", sans-serif;
+  --font-syne: "Syne", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-space-grotesk: "Space Grotesk", sans-serif;
+  --font-archivo: "Archivo", sans-serif;
+  --font-inter-tight: "Inter Tight", sans-serif;
+  --radius-default: 9999px;
+  --radius-lg: 1.25rem;
+  --radius-md: 0.75rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+section[id] {
+  scroll-margin-top: 0;
+}
+
+/* Safety net: never let any element force a horizontal scrollbar.
+   `clip` (not `hidden`) keeps position: sticky working on descendants. */
+html, body {
+  overflow-x: clip;
+}
+
+/* Liquid-glass utilities from Artistic Flair theme */
+.liquid-glass {
+  background: rgba(255, 255, 255, 0.01);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.liquid-glass-strong {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  position: relative;
+}
+
+.neo-brutal-btn {
+  background: #F27D26;
+  border: 4px solid #000;
+  box-shadow: 6px 6px 0px #000;
+}
+
+.scroll-filter-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   PROGRESSIVE EDGE BLUR — fixed, site-wide
+   -------------------------------------------------------------------------- */
+
+.progressive-blur-edges {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+  transition: opacity 180ms ease;
+}
+
+/* The About section has its own four-layer edge blur, so the fixed site-wide
+   blur is faded out while that section is pinned. */
+html.about-has-edge-blur .progressive-blur-edges {
+  opacity: 0;
+}
+
+.progressive-blur {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 14vh;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.progressive-blur--top {
+  top: 0;
+}
+
+.progressive-blur--bottom {
+  bottom: 0;
+}
+
+.progressive-blur__layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  backdrop-filter: blur(var(--blur, 1px));
+  -webkit-backdrop-filter: blur(var(--blur, 1px));
+  mask-image: var(--mask);
+  -webkit-mask-image: var(--mask);
+}
+
+.progressive-blur--top .progressive-blur__layer:nth-child(1) {
+  --blur: 1px;
+  --mask: linear-gradient(to bottom, #000 0%, #000 80%, transparent 100%);
+}
+
+.progressive-blur--top .progressive-blur__layer:nth-child(2) {
+  --blur: 2px;
+  --mask: linear-gradient(to bottom, #000 0%, #000 64%, transparent 84%);
+}
+
+.progressive-blur--top .progressive-blur__layer:nth-child(3) {
+  --blur: 4px;
+  --mask: linear-gradient(to bottom, #000 0%, #000 48%, transparent 68%);
+}
+
+.progressive-blur--top .progressive-blur__layer:nth-child(4) {
+  --blur: 8px;
+  --mask: linear-gradient(to bottom, #000 0%, #000 32%, transparent 52%);
+}
+
+.progressive-blur--top .progressive-blur__layer:nth-child(5) {
+  --blur: 12px;
+  --mask: linear-gradient(to bottom, #000 0%, #000 16%, transparent 36%);
+}
+
+.progressive-blur--top .progressive-blur__layer:nth-child(6) {
+  --blur: 16px;
+  --mask: linear-gradient(to bottom, #000 0%, transparent 18%);
+}
+
+.progressive-blur--bottom .progressive-blur__layer:nth-child(1) {
+  --blur: 1px;
+  --mask: linear-gradient(to top, #000 0%, #000 80%, transparent 100%);
+}
+
+.progressive-blur--bottom .progressive-blur__layer:nth-child(2) {
+  --blur: 2px;
+  --mask: linear-gradient(to top, #000 0%, #000 64%, transparent 84%);
+}
+
+.progressive-blur--bottom .progressive-blur__layer:nth-child(3) {
+  --blur: 4px;
+  --mask: linear-gradient(to top, #000 0%, #000 48%, transparent 68%);
+}
+
+.progressive-blur--bottom .progressive-blur__layer:nth-child(4) {
+  --blur: 8px;
+  --mask: linear-gradient(to top, #000 0%, #000 32%, transparent 52%);
+}
+
+.progressive-blur--bottom .progressive-blur__layer:nth-child(5) {
+  --blur: 12px;
+  --mask: linear-gradient(to top, #000 0%, #000 16%, transparent 36%);
+}
+
+.progressive-blur--bottom .progressive-blur__layer:nth-child(6) {
+  --blur: 16px;
+  --mask: linear-gradient(to top, #000 0%, transparent 18%);
+}
+
+.progressive-blur__fallback {
+  display: none;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+}
+
+.progressive-blur--bottom .progressive-blur__fallback {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .progressive-blur__layer {
+    display: none;
+  }
+
+  /* No opaque fallback: a black gradient would paint dark bands across the
+     white About and Process sections. Unsupported browsers simply get no
+     edge blur, which is a safe degradation. */
+  .progressive-blur__fallback {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .progressive-blur {
+    height: 9vh;
+  }
+
+  .progressive-blur--top .progressive-blur__layer:nth-child(1),
+  .progressive-blur--bottom .progressive-blur__layer:nth-child(1) {
+    --blur: 1px;
+  }
+
+  .progressive-blur--top .progressive-blur__layer:nth-child(2),
+  .progressive-blur--bottom .progressive-blur__layer:nth-child(2) {
+    --blur: 2px;
+  }
+
+  .progressive-blur--top .progressive-blur__layer:nth-child(3),
+  .progressive-blur--bottom .progressive-blur__layer:nth-child(3) {
+    --blur: 4px;
+  }
+
+  .progressive-blur--top .progressive-blur__layer:nth-child(4),
+  .progressive-blur--bottom .progressive-blur__layer:nth-child(4) {
+    --blur: 6px;
+  }
+
+  .progressive-blur--top .progressive-blur__layer:nth-child(5),
+  .progressive-blur--bottom .progressive-blur__layer:nth-child(5) {
+    --blur: 8px;
+  }
+
+  .progressive-blur--top .progressive-blur__layer:nth-child(6),
+  .progressive-blur--bottom .progressive-blur__layer:nth-child(6) {
+    --blur: 10px;
+  }
+}
+
+
+/* --------------------------------------------------------------------------
+   CAPABILITIES — continuous, calm drift for the bento tiles
+   -------------------------------------------------------------------------- */
+
+.bento-grid:hover .bento-drift {
+  animation-play-state: paused;
+}
+
+.bento-drift {
+  --drift-x: 5px;
+  --drift-y: -7px;
+  animation: capability-drift var(--drift-duration, 44s) ease-in-out infinite;
+  animation-delay: var(--drift-delay, 0s);
+  will-change: transform;
+}
+
+.bento-drift:nth-child(2) {
+  --drift-duration: 52s;
+  --drift-delay: -13s;
+  --drift-x: 7px;
+  --drift-y: 6px;
+}
+
+.bento-drift:nth-child(3) {
+  --drift-duration: 47s;
+  --drift-delay: -27s;
+  --drift-x: 4px;
+  --drift-y: -9px;
+}
+
+.bento-drift:nth-child(4) {
+  --drift-duration: 56s;
+  --drift-delay: -7s;
+  --drift-x: 6px;
+  --drift-y: 8px;
+}
+
+.bento-drift:nth-child(5) {
+  --drift-duration: 49s;
+  --drift-delay: -21s;
+  --drift-x: 5px;
+  --drift-y: -6px;
+}
+
+@keyframes capability-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  25% {
+    transform: translate3d(var(--drift-x), var(--drift-y), 0);
+  }
+  50% {
+    transform: translate3d(0, calc(var(--drift-y) * -0.45), 0);
+  }
+  75% {
+    transform: translate3d(calc(var(--drift-x) * -1), var(--drift-y), 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bento-drift {
+    animation: none;
+    transform: none;
+    will-change: auto;
+  }
+}
