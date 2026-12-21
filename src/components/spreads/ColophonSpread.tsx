@@ -65,7 +65,7 @@ export const ColophonSpread: React.FC<ColophonSpreadProps> = ({
             <p className="mt-2 text-base leading-relaxed text-[#2A1E12] max-w-prose">
               Prefer a modern, fast-moving look? The same studio, drawn a second way.
             </p>
-            <div className="mt-4 pb-2">
+            <div className="mt-5 pb-8 px-1">
               <SecondSiteButton />
             </div>
           </div>
