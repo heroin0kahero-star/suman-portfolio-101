@@ -15,6 +15,7 @@ import ErrorBoundary from "./components/ErrorBoundary";
 import { PortalStage, SectionPortals } from "./components/SectionPortal";
 import AboutSection from "./components/AboutSection";
 import LiveBuildsSection from "./components/LiveBuildsSection";
+import { ReturnToEditionButton } from "./components/ReturnToEditionButton";
 
 // About and Live Builds are part of the first paint. They own scroll-pinned
 // timelines whose measurements feed every later trigger, so mounting them on
@@ -33,6 +34,7 @@ function SectionBoundary({
 export default function App() {
   return (
     <>
+      <ReturnToEditionButton />
       <ProgressiveBlurEdges />
       <main className="relative min-h-screen bg-black text-white selection:bg-indigo-500/20">
         <HeroSection />
